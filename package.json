@@ -1,0 +1,17 @@
+{
+  "name": "browser-dialog-policy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Handle approved synthetic JavaScript dialogs with exact policies, privacy-minimized event records and explicit timeout, mismatch and cleanup evidence.",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "node --test --test-reporter=tap tests/*.test.mjs",
+    "demo": "node run.mjs demo --out runs/demo"
+  },
+  "dependencies": {
+    "playwright-core": "1.62.1"
+  }
+}

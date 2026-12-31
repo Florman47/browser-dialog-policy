@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "status": "review",
+  "summary": {
+    "cases": 6,
+    "accepted": 4,
+    "review": 2
+  },
+  "cases": [
+    {
+      "id": "notice",
+      "status": "accepted",
+      "reason": null,
+      "expected_type": "alert",
+      "decision": "accept",
+      "dialogs_observed": 1,
+      "policy_matched": true,
+      "outcome_matched": true,
+      "handler_removed": true,
+      "events": [
+        {
+          "event": "handler_registered"
+        },
+        {
+          "event": "configured_decision_applied"
+        },
+        {
+          "event": "approved_trigger_completed"
+        }
+      ]
+    },
+    {
+      "id": "confirm-yes",
+      "status": "accepted",
+      "reason": null,
+      "expected_type": "confirm",
+      "decision": "accept",
+      "dialogs_observed": 1,
+      "policy_matched": true,
+      "outcome_matched": true,
+      "handler_removed": true,
+      "events": [
+        {
+          "event": "handler_registered"
+        },
+        {
+          "event": "configured_decision_applied"
+        },
+        {
+          "event": "approved_trigger_completed"
+        }
+      ]
+    },
+    {
+      "id": "confirm-no",
+      "status": "accepted",
+      "reason": null,
+      "expected_type": "confirm",
+      "decision": "dismiss",
+      "dialogs_observed": 1,
+      "policy_matched": true,
+      "outcome_matched": true,
+      "handler_removed": true,
+      "events": [
+        {
+          "event": "handler_registered"
+        },
+        {
+          "event": "configured_decision_applied"
+        },
+        {
+          "event": "approved_trigger_completed"
+        }
+      ]
+    },
+    {
+      "id": "fixed-prompt",
+      "status": "accepted",
+      "reason": null,
+      "expected_type": "prompt",
+      "decision": "accept",
+      "dialogs_observed": 1,
+      "policy_matched": true,
+      "outcome_matched": true,
+      "handler_removed": true,
+      "events": [
+        {
+          "event": "handler_registered"
+        },
+        {
+          "event": "configured_decision_applied"
+        },
+        {
+          "event": "approved_trigger_completed"
+        }
+      ]
+    },
+    {
+      "id": "unexpected",
+      "status": "review",
+      "reason": "dialog_policy_mismatch",
+      "expected_type": "confirm",
+      "decision": "accept",
+      "dialogs_observed": 1,
+      "policy_matched": false,
+      "outcome_matched": false,
+      "handler_removed": true,
+      "events": [
+        {
+          "event": "handler_registered"
+        },
+        {
+          "event": "unexpected_dialog_dismissed"
+        },
+        {
+          "event": "approved_trigger_completed"
+        }
+      ]
+    },
+    {
+      "id": "absent",
+      "status": "review",
+      "reason": "dialog_missing",
+      "expected_type": "alert",
+      "decision": "accept",
+      "dialogs_observed": 0,
+      "policy_matched": false,
+      "outcome_matched": false,
+      "handler_removed": true,
+      "events": [
+        {
+          "event": "handler_registered"
+        },
+        {
+          "event": "approved_trigger_completed"
+        }
+      ]
+    }
+  ],
+  "scope": "Original synthetic alert/confirm/prompt workflow only; no beforeunload, native print dialog or production transaction handling."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "browser-dialog-policy",
+  "description": "Handle approved synthetic JavaScript dialogs with exact policies, privacy-minimized event records and explicit timeout, mismatch and cleanup evidence.",
+  "topics": [
+    "playwright",
+    "browser-automation",
+    "nstdata"
+  ],
+  "language": "English"
+}

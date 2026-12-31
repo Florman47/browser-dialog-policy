@@ -1,0 +1,14 @@
+{
+  "url": "https://your-approved-fixture.example/fixture",
+  "timeoutMs": 500,
+  "cases": [
+    {
+      "id": "notice",
+      "trigger": "#alert",
+      "type": "alert",
+      "message": "Original fixture notice",
+      "decision": "accept",
+      "outcome": "noted"
+    }
+  ]
+}

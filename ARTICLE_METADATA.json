@@ -1,0 +1,16 @@
+{
+  "title": "Handle JavaScript Dialogs with an Explicit Policy",
+  "meta_title": "Handle JavaScript Dialogs with an Explicit Policy",
+  "description": "Handle approved synthetic JavaScript dialogs with exact policies, privacy-minimized event records and explicit timeout, mismatch and cleanup evidence.",
+  "keywords": [
+    "browser dialog policy",
+    "Playwright",
+    "browser automation",
+    "CDP"
+  ],
+  "slug": "browser-dialog-policy",
+  "author": "repository-owner",
+  "date": "2026-12-31",
+  "status": "draft",
+  "canonical_url": "https://github.com/Arritola92/browser-dialog-policy"
+}

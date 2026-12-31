@@ -1,0 +1,17 @@
+{"case_id":"notice","event":"handler_registered"}
+{"case_id":"notice","event":"configured_decision_applied"}
+{"case_id":"notice","event":"approved_trigger_completed"}
+{"case_id":"confirm-yes","event":"handler_registered"}
+{"case_id":"confirm-yes","event":"configured_decision_applied"}
+{"case_id":"confirm-yes","event":"approved_trigger_completed"}
+{"case_id":"confirm-no","event":"handler_registered"}
+{"case_id":"confirm-no","event":"configured_decision_applied"}
+{"case_id":"confirm-no","event":"approved_trigger_completed"}
+{"case_id":"fixed-prompt","event":"handler_registered"}
+{"case_id":"fixed-prompt","event":"configured_decision_applied"}
+{"case_id":"fixed-prompt","event":"approved_trigger_completed"}
+{"case_id":"unexpected","event":"handler_registered"}
+{"case_id":"unexpected","event":"unexpected_dialog_dismissed"}
+{"case_id":"unexpected","event":"approved_trigger_completed"}
+{"case_id":"absent","event":"handler_registered"}
+{"case_id":"absent","event":"approved_trigger_completed"}
